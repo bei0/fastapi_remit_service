@@ -1,0 +1,5 @@
+config:
+  active: !env ${ENV, local}           # 激活环境， 获取ENV环境变量，如果不存在赋值env
+  include: !config ${service:True}   # 跟随启动服务的配置文件
+  # 会优先处理当前文件中config.{active}.yaml, 随后处理include的配置文件，如果出现相同会进行覆盖
+

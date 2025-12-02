@@ -1,0 +1,7 @@
+service:
+  ip: 0.0.0.0
+  port: 9066
+  service_name: et_order_service
+
+router:
+  prefix: ""

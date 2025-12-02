@@ -1,0 +1,11 @@
+cloud:
+  nacos:
+    discovery:
+      enabled: true
+      namespace: "test"
+      group: "test"
+      server_addr: '192.168.20.10:8848'
+      cluster_name: "text"
+
+  application:
+    name: test-service
